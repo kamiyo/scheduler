@@ -1,0 +1,20 @@
+(ns dayMap)
+
+(def dayMap [[:Monday 9]
+             [:Monday 10]
+             [:Monday 11]
+             [:Monday 13]
+             [:Monday 14]
+             [:Tuesday 9]
+             [:Tuesday 10]
+             [:Tuesday 11]
+             [:Tuesday 13]
+             [:Tuesday 14]
+             [:Wednesday 9]
+             [:Wednesday 10]
+             [:Wednesday 11]
+             [:Wednesday 13]
+             [:Wednesday 14]
+             [:Thursday 9]
+             [:Thursday 10]
+             [:Thursday 11]])
