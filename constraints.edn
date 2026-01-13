@@ -1,0 +1,69 @@
+{:constraints
+ {:Menghui {:Monday [14 15]
+            :Wednesday [14 15]}
+  :Rui {:Monday [9 10]
+        :Tuesday [10]
+        :Wednesday [9 10]
+        :Thursday [10]
+        :Friday [9 10]}
+  :Qilei {:Tuesday [9 10 14]
+          :Thursday [9 10 14]
+          :Friday [9]}
+  :Zhihan {:Monday [11]
+           :Wednesday [11]
+           :Friday [11]}
+  :Yijing {:Monday [10]
+           :Wednesday [10]
+           :Friday [10]}
+  :Iris {:Monday [10 14]
+         :Wednesday [10 14]
+         :Friday [10]}
+  :Abby {:Monday [9 13 14 16 17]
+         :Tuesday [14 15 16 17]
+         :Wednesday [9 13 14 16 17]
+         :Thursday [14 15 16 17]
+         :Friday [9]}
+  :Xueyan {:Monday [14 15 16]
+           :Wednesday [14 15 16]}
+  :Naren {:Monday :all
+          :Tuesday [9 10 11 14 15]
+          :Wednesday [9 10]
+          :Thursday [9 10 14]
+          :Friday [9 10]}
+  :Xu {:Monday [9 10]
+       :Tuesday [14 15]
+       :Wednesday [9 10]
+       :Thursday [14 15]}
+  :Anan {:Monday :all}
+  :Andreas {:Tuesday :all
+            :Wednesday :all
+            :Thursday [13 14]
+            :Friday :all}
+  :Veronica {:Monday [9 13]
+             :Tuesday [9 11 13 14 15]
+             :Wednesday [9 13]
+             :Thursday [9 11 13 14 15]
+             :Friday [9 13]}
+  :Zoey {:Monday [9]
+         :Tuesday [9 11 13 14 16]
+         :Wednesday [9]
+         :Thursday [9 11 13 14 16]
+         :Friday [9]}
+  :Thanawat {:Monday [11]
+             :Wednesday [11]
+             :Friday [11]}
+  :Yaowen {:Monday [12 13 16 17]
+           :Wednesday [12 13 16 17]
+           :Friday [12 13 16 17]}
+  :Mario {:Tuesday [14 15 16 17 18]
+          :Thursday [14 15 16 17 18]}
+  :Victoria {:Tuesday :all
+             :Wednesday [11]}}
+ :preferences {:Andreas {:Monday :all
+                         :Friday :all}
+               :Abby {:Tuesday :all
+                      :Thursday :all}
+               :Qilei {:Friday :all}
+               :Xueyan {:Wednesday :all
+                        :Thursday :all}
+               :Naren {:Wednesday :all}}}

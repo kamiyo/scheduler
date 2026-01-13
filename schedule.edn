@@ -1,0 +1,8 @@
+{:score 4,
+ :delta 292.0,
+ :schedule
+ {:Monday
+  {9 :Menghui, 10 :Veronica, 11 :Andreas, 13 :Mario, 14 :Yijing},
+  :Tuesday {9 :Rui, 10 :Yaowen, 11 :Iris, 13 :Abby, 14 :Zhihan},
+  :Wednesday {9 :Anan, 10 :Zoey, 11 :Xu, 13 :Qilei, 14 :Naren},
+  :Thursday {9 :Thanawat, 10 :Xueyan, 11 :Victoria}}}
